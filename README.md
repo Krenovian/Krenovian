@@ -1,4 +1,4 @@
-<img src="assets/city.svg" width="100%" alt="Athuljith M S, full-stack developer. My year on GitHub drawn as a city: one plot per day, one floor per contribution. The tallest tower is 57 contributions on 23 December.">
+<img src="assets/city.svg" width="100%" alt="Athuljith M S. Every light is a night I kept. My year on GitHub drawn as a city: one plot per day, one floor per contribution. The tallest tower is 57 contributions on 23 December.">
 
 I build software that businesses run on: the website customers see, the app staff use, and the admin panel and API behind both.
 
